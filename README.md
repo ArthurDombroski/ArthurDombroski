@@ -1,42 +1,38 @@
-<h1 align="center">Olá, eu sou o Arthur 👋</h1>
+<h1 align="center">Olá, eu sou o Arthur</h1>
 
 <p align="center">
-  Desenvolvedor Backend <br>
+  Desenvolvedor Back End | Node.js, NestJS e TypeScript
 </p>
 
 ---
 
 ### Sobre mim
 
-- Cursando **Desenvolvimento de Sistemas** na ETEC Bento Quirino
-- Foco em **desenvolvimento backend**.
-- Construindo projetos reais para aprender arquitetura, boas práticas e integração de sistemas
+- Desenvolvedor na **Texan Group**, trabalhando com **NestJS**
+- Técnico em **Desenvolvimento de Sistemas** pela ETEC Bento Quirino
+- Próximo passo: graduação em **Análise e Desenvolvimento de Sistemas**
+- Experiência em projetos com APIs REST, autenticação, modelagem de dados e integração de sistemas
 
 ---
 
 ### Stack principal
 
-**Backend**
+**Back End**
+
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 
-**Banco de dados & Infra**
+**Banco de dados e infraestrutura**
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-**IoT & Tempo real**
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat&logo=socket.io&logoColor=white)
-
+---
 
 ### Como me encontrar
 
-- LinkedIn: https://www.linkedin.com/in/arthur-dombroski/
-- Email: arthurbdombroski@gmail.com
-
----
-
+- LinkedIn: [arthur-dombroski](https://www.linkedin.com/in/arthur-dombroski/)
+- E-mail: [arthurbdombroski@gmail.com](mailto:arthurbdombroski@gmail.com)
